@@ -4,9 +4,9 @@ export const themeConfig: ThemeConfig = {
   // SITE INFO ///////////////////////////////////////////////////////////////////////////////////////////
   site: {
     website: 'https://chiri.the3ash.com/', // Site domain
-    title: 'Dear David', // Site title
-    author: 'Ashes', // Author name
-    description: 'Letters of sparks, divine kept tide', // Site description
+    title: 'The Empty Chair', // Site title
+    author: 'Andrew', // Author name
+    description: 'The Empty Chair Blog', // Site description
     language: 'en-US' // Default language
   },
 
