@@ -4,7 +4,7 @@ pubDate: '2026-11-29T18:11:00+01:00'
 ---
 
 
-You sit yourself down in the empty chair again. You are scared. It seems irrational, but there is a fear, what if... and the fear doesn't just take you to hell, it unfolds all the catastrophisations down to homelessness down to health problems down to poverty down to even jail. The feeling is scary and you do not know where it comes from but facing it good. Putting it on paper is good. You see the emotion, it is catastrophisation, and it most likely will never happen. You do not know where the lump underneath your chest in anxiety is coming from, but there is an irritational fear and you see it now.
+You sit yourself down in the empty chair again. You are scared. It seems irrational, but there is a fear, what if... and the fear doesn't just take you to hell, it unfolds all the catastrophisations down to homelessness down to health problems down to poverty down to even jail. The feeling is scary and you do not know where it comes from but facing it is good. Putting it on paper is good. You see the emotion, it is catastrophisation, and it most likely will never happen. You do not know where the lump underneath your chest in anxiety is coming from, but there is an irritational fear and you see it now.
 
 It is the backup plans, the backup plans that have all failed or are not figured out. And the thing is you do not even have a primary plan until now. You do not have a job, you have a disability, and you do not know if money will come in or not on a claim. You have nothing at the moment, and are scared.
 
