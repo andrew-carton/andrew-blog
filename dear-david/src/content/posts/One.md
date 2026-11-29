@@ -1,5 +1,5 @@
 ---
-title: 'Let\'s face it!'
+title: "Let's face it!"
 pubDate: '2026-11-29T17:11:00+01:00'
 ---
 
