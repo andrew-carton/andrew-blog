@@ -3,7 +3,7 @@ title: "Activities"
 pubDate: '2026-11-30T11:11:00+01:00'
 ---
 
-You sit yourself in the empty chair. You notice the time is 11:11. It is a bit of a childish thrill, but you noticed. 11:11 means something.
+You sit yourself in the empty chair. You notice the time is 11-11. It is a bit of a childish thrill, but you noticed. 11-11 means something.
 
 Wake up! You enjoy computer games! Load up a computer game, it does not matter which, load up any game, load it up for even ten minutes, play it. You need to stop whinging and moaning internally, and start activating enjoyable activities again.
 
