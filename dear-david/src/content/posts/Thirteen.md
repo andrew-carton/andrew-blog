@@ -2,7 +2,6 @@
 title: "Recovery"
 pubDate: '2026-12-04T14:43:00+01:00'
 ---
-
 You sit yourself in the empty chair!
 
 Recovery is a collection of functioning patterns that one observes one does when one is feeling fine, in contrast to those when one is not feeling well.
