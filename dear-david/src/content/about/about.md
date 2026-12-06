@@ -2,5 +2,5 @@
 title: 'About'
 ---
 
-This is an empty blog
+Channellings - put muck on paper, see what appears...
 
