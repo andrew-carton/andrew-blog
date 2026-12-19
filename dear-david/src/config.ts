@@ -3,10 +3,10 @@ import type { ThemeConfig } from './types'
 export const themeConfig: ThemeConfig = {
   // SITE INFO ///////////////////////////////////////////////////////////////////////////////////////////
   site: {
-    website: 'https://chiri.the3ash.com/', // Site domain
-    title: 'The Empty Chair', // Site title
+    website: 'https://andrew.ie', // Site domain
+    title: '101 Days of trying to become a Buddhist Monk', // Site title
     author: 'Andrew', // Author name
-    description: 'The Empty Chair Blog', // Site description
+    description: 'Buddha 101', // Site description
     language: 'en-US' // Default language
   },
 
