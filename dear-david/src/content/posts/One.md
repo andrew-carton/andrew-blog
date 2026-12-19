@@ -1,6 +1,6 @@
 ---
-title: "Empty blog"
-pubDate: '2026-12-06T11:11:00+01:00'
+title: "Day One"
+pubDate: '2026-12-19T18:19:00+01:00'
 ---
 
-This is an empty blog
+Pending ... when I start
