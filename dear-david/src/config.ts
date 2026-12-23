@@ -4,9 +4,9 @@ export const themeConfig: ThemeConfig = {
   // SITE INFO ///////////////////////////////////////////////////////////////////////////////////////////
   site: {
     website: 'https://andrew.ie', // Site domain
-    title: '101 Days of trying to become a Buddhist Monk', // Site title
+    title: 'Archangel Michael', // Site title
     author: 'Andrew', // Author name
-    description: 'Buddha 101', // Site description
+    description: 'Blog dedicated to Archangel Michael', // Site description
     language: 'en-US' // Default language
   },
 
