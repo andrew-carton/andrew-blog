@@ -16,7 +16,8 @@ type GroupItem = {
 const groups: Record<string, GroupItem[]> = {}
 
 posts.forEach((post, i) => {
-  const date = new Date(post.data.pubDate)
+  /* const date = new Date(post.data.pubDate) */
+  const date = new Date() 
   const key = date.toISOString().split("T")[0]
 
   if (!groups[key]) groups[key] = []
