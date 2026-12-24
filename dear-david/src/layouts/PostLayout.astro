@@ -44,7 +44,7 @@ const shouldRenderLinkCard = themeConfig.post.linkCard && contentFeatures.hasLin
         <BackButton />
         {shouldRenderToc && <TableOfContents toc={toc} />}
         <div class="title">
-          <h1>{title}</h1>
+          <h1>{title.replace(/^##/, '')}</h1>
           <div class="date">
 		  <!--
             <FormattedDate date={pubDate} context="post" />
