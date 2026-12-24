@@ -8,7 +8,6 @@ const { posts } = Astro.props as PostListProps
 
 import type { CollectionEntry } from 'astro:content'
 
-/*
 type GroupItem = {
   post: CollectionEntry<'posts'>
   i: number
@@ -24,18 +23,9 @@ posts.forEach((post, i) => {
 
   groups[key].push({ post, i })
 })
-*/
-
-const postList = posts.map((post, i) => ({
-  post,
-  i,
-}))
-
-
 
 ---
 
-/*
 {Object.entries(groups).map(([day, group]) => (
   <section>
     <!-- <h2 class="date-group"></h2> -->
@@ -72,41 +62,6 @@ const postList = posts.map((post, i) => ({
     </ul>
   </section>
 ))}
-*/
-
-<section>
-  <ul>
-    {
-      posts.map((post, i) => (
-        <li>
-          <a href={`/${post.id}/`}>
-            <div class={`post-item ${!themeConfig.date.dateOnRight ? 'date-left' : ''}`}>
-
-              {!themeConfig.date.dateOnRight && (
-                <p class="date font-features">
-                  <FormattedDate index={posts.length - i} />
-                </p>
-              )}
-
-              <p class="title">{post.data.title}</p>
-
-              {themeConfig.date.dateOnRight && (
-                <div class="divider-empty"></div>
-              )}
-
-              {themeConfig.date.dateOnRight && (
-                <p class="date font-features">
-                  <FormattedDate index={posts.length - i} />
-                </p>
-              )}
-            </div>
-          </a>
-        </li>
-      ))
-    }
-  </ul>
-</section>
-
 
 
 
