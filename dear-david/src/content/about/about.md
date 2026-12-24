@@ -2,5 +2,6 @@
 title: 'About'
 ---
 
-This is a blog dedicated to Archangel Michael.
+Ramblings using the sight, by Seer Akmial
+
 
