@@ -44,7 +44,9 @@ posts.forEach((post, i) => {
                   </p>
                 )}
 
-                <p class="title">{post.data.title}</p>
+                <p class:list={['title', { special: post.data.title.startsWith('##') }]}>
+ 			 {post.data.title.replace(/^##/, '')}
+		</p>
 
                 {themeConfig.date.dateOnRight && (
                   <div class="divider-empty"></div>
@@ -69,6 +71,10 @@ posts.forEach((post, i) => {
 <div class="placeholder"></div>
 
 <style>
+ .title.special {
+  color: red;
+}
+
   ul {
     padding: 0;
     margin: 0;
