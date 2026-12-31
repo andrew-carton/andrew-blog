@@ -4,9 +4,9 @@ export const themeConfig: ThemeConfig = {
   // SITE INFO ///////////////////////////////////////////////////////////////////////////////////////////
   site: {
     website: 'https://andrew.ie', // Site domain
-    title: 'The Seer Akmial', // Site title
+    title: 'New Project - Coming soon', // Site title
     author: 'Andrew', // Author name
-    description: 'A blog using the sight ', // Site description
+    description: 'A blog with something new...', // Site description
     language: 'en-US' // Default language
   },
 

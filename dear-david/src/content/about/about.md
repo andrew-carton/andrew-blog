@@ -2,6 +2,6 @@
 title: 'About'
 ---
 
-Ramblings using the sight, by Seer Akmial
+Looking for a new project
 
 
